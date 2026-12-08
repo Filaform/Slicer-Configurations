@@ -21,7 +21,7 @@ The part after the `@` is the machine. That is how the website builds a download
 
 ## Supported machines
 
-**Bambu Studio** (0.4 mm nozzle): A1 mini, A1, A2L, P1P, P1S, P2S, X1, X1 Carbon, X1E, X2D, H2S, H2D, H2D Pro, H2C, H3C.
+**Bambu Studio** (0.4 mm nozzle): A1 mini, A1, A2L, P1P, P1S, P2S, X1, X1 Carbon, X1E, X2D, H2S, H2D, H2D Pro, H2C, H3C, P3C.
 
 **PrusaSlicer 2.9.x** (0.4 mm, standard and high-flow where Prusa offers both):
 
